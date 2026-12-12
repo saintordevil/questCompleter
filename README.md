@@ -1,6 +1,6 @@
 # QuestCompleter
 
-An autonomous Vencord userplugin that enrolls in supported Discord Quests, progresses their objectives in the background, and claims rewards through Discord's native claim flow. Search for **QuestCompleter** (or **QuestComputer**) in Vencord's plugin list once installed.
+An autonomous Vencord userplugin that enrolls in supported Discord Quests, progresses their objectives in the background, and claims rewards through Discord's native claim flow.
 
 **[Start here](#start-here)** · **[What it handles](#what-it-handles)** · **[Plugin source](index.tsx)** · **[License](LICENSE)**
 

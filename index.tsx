@@ -1528,7 +1528,6 @@ function StatsPanel() {
 export default definePlugin({
     name: "QuestCompleter",
     description: "Handles compatible Discord quests, linked-console tracking, and reward claims through Discord's native challenge flow.",
-    searchTerms: ["QuestComputer"],
     authors: [{
         name: "saintordevil",
         id: 0n
